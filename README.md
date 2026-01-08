@@ -21,22 +21,22 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 ## Project Structure
 
 src/
-|
-|-- components/
-│   > Note.jsx
 │
-|-- NoteForm/
-│   > NoteForm.jsx
-│   > noteform.css
+├── components/
+│ ├── Note.jsx
 │
-|-- NoteList/
-│   > NoteList.jsx
-│   > notelist.css
+├── NoteForm/
+│ ├── NoteForm.jsx
+│ └── noteform.css
 │
-|-- App.jsx
-|-- App.css
-|-- index.css
-|-- main.jsx
+├── NoteList/
+│ ├── NoteList.jsx
+│ └── notelist.css
+│
+├── App.jsx
+├── App.css
+├── index.css   
+└── main.jsx
 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
