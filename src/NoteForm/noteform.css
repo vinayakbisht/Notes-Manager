@@ -1,0 +1,43 @@
+
+.noteform-container{
+    border: 2px solid rgb(44, 87, 44);
+    width: 100%;
+    padding: 0.5rem 1rem 1rem 1rem;
+    border-radius: 6px;
+}
+.noteform-heading{
+    font-size: 1.2rem;
+    margin-bottom: 0.3rem;
+}
+.noteform-container input,textarea,button{
+    width: 100%;
+    padding: 0.5rem 0;
+}
+
+.noteform-container textarea {
+  resize: vertical;
+}
+
+.noteform-container .submit-btn{
+    background-color: rgb(17 130 125 / 84%);
+    color: white;
+    cursor: pointer;
+    border: 2px solid rgb(17 130 125 / 84%);
+    transition: all 0.4s ease-in-out;
+}
+
+.noteform-container .submit-btn:hover{
+    background-color: white;
+    color: rgb(17 130 125 / 84%);
+}
+
+.validation-error{
+    color: #d03838;
+    font-size: 0.7rem;
+    margin-bottom: 3px;
+    transition: opacity 0.3s ease;
+}
+
+.validation-error.hidden{
+    opacity: 0;
+}

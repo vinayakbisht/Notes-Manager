@@ -1,0 +1,78 @@
+
+.notelist-container{
+    border: 2px solid rgb(23, 45, 77);
+    width: 100%;
+    padding: 0.5rem 1rem 1rem 1rem;
+    height: 100vh;
+    overflow-y: auto;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    scrollbar-gutter: stable;    
+}
+.notelist-heading{
+    font-size: 1.2rem;
+    margin-bottom: 0.3rem;
+}
+.notelist-container::-webkit-scrollbar{
+    width: 6px;
+}
+
+.notelist-container::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 6px;
+}
+.notelist-container:hover::-webkit-scrollbar-thumb {
+  background: rgb(22, 169, 174)
+}
+
+.notelist-container .no-note-msg{
+    text-align: center;
+    margin-top: 11vmin;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: green;
+    line-height: 21px;
+}
+.note{
+    border: 2px solid rgb(9, 112, 116);
+    position: relative;
+    padding: 5px;
+    margin-bottom: 7px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.note-heading{
+  margin-bottom: 2px;
+  color: teal;
+}
+.note-info{
+  font-size: 0.9rem;
+}
+.note .delete-btn{
+    position: absolute;
+    width: 18px;
+    top: 5px;
+    right: 5px;
+    padding: 1px;
+    border: 2px solid teal;
+    border-radius: 4px;
+    color: teal;
+    cursor: pointer;
+}
+
+
+.loader{
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    border: 8px solid rgba(46, 208, 208, 0.3);
+    border-top: 8px solid rgb(17, 130, 125);
+    animation: spin 1s linear infinite;
+    margin: 50px auto;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
